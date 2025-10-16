@@ -135,3 +135,9 @@ fun TataletakBoxColumnRow(modifier: Modifier = Modifier) { // [cite: 3]
         }
         Spacer(modifier = Modifier.height(height = 10.dp)) // [cite: 4]
         Box(
+            modifier = modifier
+                .height(500.dp) // [cite: 4, 25]
+                .fillMaxWidth()
+                .background(color = Color.Cyan), // [cite: 4, 26]
+            contentAlignment = Alignment.Center // [cite: 4, 27]
+        ) {
