@@ -104,4 +104,13 @@ fun TataletakRowColumn(modifier: Modifier = Modifier) { // [cite: 3]
 }
 
 @Composable
-fun TataletakBoxColumnRow(modifier: Modifier = Modifier)
+fun TataletakBoxColumnRow(modifier: Modifier = Modifier) { // [cite: 3]
+    val gambar = painterResource(id = R.drawable.wpp) // [cite: 3]
+    Column(modifier = modifier) {
+        Box(
+            modifier = modifier
+                .height(110.dp) // [cite: 3]
+                .fillMaxWidth()
+                .background(color = Color.Yellow), // [cite: 3]
+            contentAlignment = Alignment.Center // [cite: 3]
+        ) {
