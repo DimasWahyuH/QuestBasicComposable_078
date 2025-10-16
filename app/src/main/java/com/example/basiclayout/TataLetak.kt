@@ -146,3 +146,13 @@ fun TataletakBoxColumnRow(modifier: Modifier = Modifier) { // [cite: 3]
                 contentDescription = null, // [cite: 29]
                 contentScale = ContentScale.Fit // [cite: 30, 31]
             )
+            Text(
+                text = "My Gofun", // [cite: 32]
+                fontSize = 50.sp, // [cite: 4, 33]
+                color = Color.Red, // [cite: 4, 34]
+                fontWeight = FontWeight.Bold, // [cite: 35]
+                fontFamily = FontFamily.Cursive // [cite: 36]
+            )
+        }
+    }
+}
