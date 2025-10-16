@@ -133,3 +133,5 @@ fun TataletakBoxColumnRow(modifier: Modifier = Modifier) { // [cite: 3]
                 }
             }
         }
+        Spacer(modifier = Modifier.height(height = 10.dp)) // [cite: 4]
+        Box(
