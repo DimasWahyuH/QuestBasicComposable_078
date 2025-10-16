@@ -102,3 +102,6 @@ fun TataletakRowColumn(modifier: Modifier = Modifier) { // [cite: 3]
         }
     }
 }
+
+@Composable
+fun TataletakBoxColumnRow(modifier: Modifier = Modifier)
