@@ -119,9 +119,9 @@ fun TataletakBoxColumnRow(modifier: Modifier = Modifier) { // [cite: 3]
                     modifier = modifier.fillMaxWidth(),
                     horizontalArrangement = Arrangement.SpaceEvenly
                 ) {
-                    Text(text = "Col1 Row1 Komponen1") // [cite: 4]
-                    Text(text = "Col1 Row1 Komponen2") // [cite: 3]
-                    Text(text = "Col1 Row1 Komponen3") // [cite: 3]
+                    Text(text = "tes") // [cite: 4]
+                    Text(text = "secret") // [cite: 3]
+                    Text(text = "oke") // [cite: 3]
                 }
                 Row(
                     modifier = modifier.fillMaxWidth(),
