@@ -141,3 +141,8 @@ fun TataletakBoxColumnRow(modifier: Modifier = Modifier) { // [cite: 3]
                 .background(color = Color.Cyan), // [cite: 4, 26]
             contentAlignment = Alignment.Center // [cite: 4, 27]
         ) {
+            Image(
+                painter = gambar, // [cite: 28]
+                contentDescription = null, // [cite: 29]
+                contentScale = ContentScale.Fit // [cite: 30, 31]
+            )
